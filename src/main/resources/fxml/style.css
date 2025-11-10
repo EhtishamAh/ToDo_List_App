@@ -32,3 +32,100 @@
 .label {
     -fx-text-fill: #BBBBBB;
 }
+
+
+/* ===================================================
+   Main Application Styles
+   =================================================== */
+
+/* The root pane for the main app */
+.root-pane {
+    -fx-background-color: #2B2B2B;
+}
+
+/* Sidebar (Left) */
+.sidebar {
+    -fx-background-color: #3C3F41;
+}
+
+/* Main Content Area (Center) */
+.main-content {
+    -fx-background-color: #2B2B2B;
+}
+
+/* Big heading labels */
+.heading-label {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #FFFFFF;
+}
+
+/* Smaller form labels */
+.form-label {
+    -fx-font-size: 14px;
+    -fx-text-fill: #BBBBBB;
+    -fx-padding: 5px 0 0 0;
+}
+
+/* --- Task List --- */
+.list-view {
+    -fx-background-color: #3C3F41;
+}
+
+.list-cell {
+    -fx-background-color: transparent;
+    -fx-text-fill: #DDDDDD; /* Bright text for tasks */
+    -fx-font-size: 16px;
+    -fx-padding: 10px;
+}
+
+.list-cell:filled:hover {
+    -fx-background-color: #555555;
+}
+
+/* Selected Task in List */
+.list-cell:filled:selected, .list-cell:filled:selected:focused {
+    -fx-background-color: #00AFFF; /* Our electric blue accent */
+    -fx-text-fill: #FFFFFF;
+}
+
+/* --- Form Fields (Text, Combo Box) --- */
+.text-field, .text-area, .combo-box {
+    -fx-background-color: #3C3F41;
+    -fx-text-fill: #EAEAEA;
+    -fx-border-color: #555555;
+    -fx-border-width: 1px;
+    -fx-border-radius: 3px;
+    -fx-font-size: 14px;
+}
+
+.text-area .content { /* Style the text area's content background */
+    -fx-background-color: #3C3F41;
+}
+
+.combo-box .list-cell { /* Style the dropdown list */
+    -fx-background-color: #3C3F41;
+    -fx-text-fill: #EAEAEA;
+}
+
+/* --- Buttons --- */
+.button {
+    -fx-background-color: #00AFFF;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-weight: bold;
+    -fx-background-radius: 5px;
+    -fx-padding: 10px 15px;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: #008FCC; /* Darker blue on hover */
+}
+
+/* Special button styles for delete */
+#deleteButton {
+    -fx-background-color: #E74C3C; /* Red */
+}
+#deleteButton:hover {
+    -fx-background-color: #C0392B; /* Darker red */
+}
