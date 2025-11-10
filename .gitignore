@@ -1,0 +1,7 @@
+
+# NetBeans/Maven build files
+/target/
+
+# NetBeans project files
+nb-configuration.xml
+nbactions.xml
