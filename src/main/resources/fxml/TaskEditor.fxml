@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.String?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.VBox?>
+
+<!-- 
+This is Screen 2: The "Detail" form for adding or editing a task.
+It's controlled by "TaskEditorController".
+-->
+<VBox prefHeight="450.0" prefWidth="400.0" spacing="15.0" styleClass="root-pane" 
+      xmlns="http://javafx.com/javafx/21" 
+      xmlns:fx="http://javafx.com/fxml/1" 
+      fx:controller="com.mycompany.to_do_list.TaskEditorController">
+    
+    <stylesheets>
+        <String fx:value="/fxml/style.css" />
+    </stylesheets>
+    
+    <padding>
+        <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+    </padding>
+    
+    <Label fx:id="editorTitleLabel" styleClass="heading-label" text="Add New Task" />
+    
+    <Label styleClass="form-label" text="Title" />
+    <TextField fx:id="titleField" promptText="What do you need to do?" />
+    
+    <Label styleClass="form-label" text="Description" />
+    <TextArea fx:id="descriptionArea" prefHeight="100.0" promptText="Add more details..." wrapText="true" />
+    
+    <Label styleClass="form-label" text="Priority" />
+    <ComboBox fx:id="priorityComboBox" prefWidth="Infinity" />
+    
+    <Button fx:id="saveButton" maxWidth="Infinity" onAction="#handleSaveTask" text="Save Task" />
+    <Button fx:id="cancelButton" maxWidth="Infinity" onAction="#handleCancel" text="Cancel" styleClass="button-cancel" />
+    
+</VBox>

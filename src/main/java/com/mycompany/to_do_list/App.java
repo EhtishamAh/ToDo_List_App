@@ -51,7 +51,7 @@ public class App extends Application {
 
             try {
                 // CORRECTED PATH: It's just "/fxml/MainView.fxml"
-                FXMLLoader mainLoader = new FXMLLoader(App.class.getResource("/fxml/MainView.fxml"));
+                FXMLLoader mainLoader = new FXMLLoader(App.class.getResource("/fxml/TaskList.fxml"));
                 Parent mainRoot = mainLoader.load();
                 
                 Scene mainScene = new Scene(mainRoot, 800, 600); 

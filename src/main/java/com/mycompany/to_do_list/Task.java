@@ -61,6 +61,7 @@ public class Task {
     /**
      * This will be used to display the task in our
      * JavaFX ListView. It's a simple, readable format.
+     * @return 
      */
     @Override
     public String toString() {

@@ -129,3 +129,18 @@
 #deleteButton:hover {
     -fx-background-color: #C0392B; /* Darker red */
 }
+
+/* --- Button Bar at bottom of List View --- */
+.button-bar {
+    -fx-background-color: #3C3F41;
+    -fx-border-color: #555555 transparent transparent transparent;
+    -fx-border-width: 1px;
+}
+
+/* --- Special Cancel Button --- */
+.button-cancel {
+    -fx-background-color: #555555;
+}
+.button-cancel:hover {
+    -fx-background-color: #777777;
+}
