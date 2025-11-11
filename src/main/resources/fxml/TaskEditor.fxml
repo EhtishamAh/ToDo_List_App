@@ -9,11 +9,7 @@
 <?import javafx.scene.control.TextField?>
 <?import javafx.scene.layout.VBox?>
 
-<!-- 
-This is Screen 2: The "Detail" form for adding or editing a task.
-It's controlled by "TaskEditorController".
--->
-<VBox prefHeight="450.0" prefWidth="400.0" spacing="15.0" styleClass="root-pane" 
+<VBox prefWidth="400.0" spacing="15.0" styleClass="root-pane" 
       xmlns="http://javafx.com/javafx/21" 
       xmlns:fx="http://javafx.com/fxml/1" 
       fx:controller="com.mycompany.to_do_list.TaskEditorController">
@@ -37,6 +33,8 @@ It's controlled by "TaskEditorController".
     <Label styleClass="form-label" text="Priority" />
     <ComboBox fx:id="priorityComboBox" prefWidth="Infinity" />
     
+    <Label styleClass="form-label" text="Category" />
+    <TextField fx:id="categoryField" promptText="e.g., School, Work, Home" />
     <Button fx:id="saveButton" maxWidth="Infinity" onAction="#handleSaveTask" text="Save Task" />
     <Button fx:id="cancelButton" maxWidth="Infinity" onAction="#handleCancel" text="Cancel" styleClass="button-cancel" />
     

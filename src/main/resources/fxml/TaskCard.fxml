@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox fx:id="cardRoot" spacing="5.0" styleClass="task-card" 
+      xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.mycompany.to_do_list.TaskCardController">
+    <padding>
+        <Insets bottom="15.0" left="15.0" right="15.0" top="15.0" />
+    </padding>
+    
+    <Label fx:id="statusLabel" styleClass="card-status" text="STATUS" />
+    <Label fx:id="categoryLabel" styleClass="card-category" text="CATEGORY" />
+    <Label fx:id="titleLabel" styleClass="card-title" text="Task Title Goes Here" />
+    <Label fx:id="descriptionLabel" styleClass="card-description" text="A short preview of the description..." />
+    
+</VBox>

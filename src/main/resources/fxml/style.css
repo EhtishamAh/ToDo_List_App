@@ -144,3 +144,129 @@
 .button-cancel:hover {
     -fx-background-color: #777777;
 }
+
+/* ===================================================
+   Task Card Styles
+   =================================================== */
+
+/* This is the main card container */
+.task-card {
+    -fx-background-color: #3C3F41; /* Dark grey card background */
+    -fx-background-radius: 8px; /* Rounded corners */
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.4), 10, 0, 0, 3); /* Drop shadow */
+    -fx-cursor: hand; /* Show hand cursor on hover */
+    -fx-border-width: 2px;
+    -fx-border-color: transparent; /* Default no border */
+}
+
+/* Change style on hover for a nice effect */
+.task-card:hover {
+    -fx-background-color: #45494B;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.6), 15, 0, 0, 4);
+}
+
+/* --- Priority Borders --- */
+.priority-high {
+    -fx-border-color: #E74C3C; /* Red border for HIGH */
+}
+.priority-medium {
+    -fx-border-color: #00AFFF; /* Blue border for MEDIUM */
+}
+.priority-low {
+    -fx-border-color: #555555; /* Grey border for LOW */
+}
+
+
+/* --- Card Text Styles --- */
+.card-category {
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #00AFFF; /* Electric blue category */
+    -fx-padding: 0 0 5px 0;
+}
+
+.card-title {
+    -fx-font-size: 18px; /* Bigger, bolder title */
+    -fx-font-weight: bold;
+    -fx-text-fill: #FFFFFF; /* White text */
+}
+
+.card-description {
+    -fx-font-size: 13px;
+    -fx-text-fill: #BBBBBB; /* Light grey for description */
+    -fx-wrap-text: true; /* Wrap text if it's long */
+}
+
+/* ===================================================
+   Scroll Pane Styles
+   =================================================== */
+
+/* Make the scroll-pane itself transparent */
+.scroll-pane {
+    -fx-background-color: transparent;
+}
+
+/* Style the content viewport */
+.scroll-pane .viewport {
+    -fx-background-color: transparent;
+}
+
+/* Style the scroll-bar */
+.scroll-bar:vertical, .scroll-bar:horizontal {
+    -fx-background-color: #2B2B2B; /* Dark background for the bar track */
+}
+
+/* Style the "thumb" (the part you drag) */
+.scroll-bar .thumb {
+    -fx-background-color: #555555; /* Grey thumb */
+    -fx-background-radius: 5px;
+}
+
+.scroll-bar .thumb:hover {
+    -fx-background-color: #777777;
+}
+
+
+/* ===================================================
+   Task Status Styles
+   =================================================== */
+
+/* --- Card visual state --- */
+.task-card-complete {
+    -fx-opacity: 0.6; /* Fade out the entire card */
+}
+
+/* Strikethrough the title when complete */
+.task-card-complete .card-title {
+    -fx-strikethrough: true;
+}
+
+/* --- Base style for the status label --- */
+.card-status {
+    -fx-font-size: 10px;
+    -fx-font-weight: bold;
+    -fx-padding: 3px 6px;
+    -fx-background-radius: 5px;
+    /* Aligns the badge to the left */
+    -fx-alignment: baseline-left; 
+    -fx-max-width:-Infinity; /* Allows badge to size to its text */
+}
+
+/* --- Specific colors for the status --- */
+.status-incomplete {
+    -fx-background-color: #555555; /* Grey */
+    -fx-text-fill: #FFFFFF;
+}
+
+.status-complete {
+    -fx-background-color: #2ECC71; /* Green */
+    -fx-text-fill: #FFFFFF;
+}
+
+/* --- Style for a "selected" card --- */
+.task-card-selected {
+    /* Bright white border to show selection */
+    -fx-border-color: #FFFFFF;
+    -fx-border-width: 2px;
+}
+    
